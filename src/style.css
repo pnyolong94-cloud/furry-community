@@ -1,0 +1,29 @@
+* { box-sizing: border-box; }
+body { margin: 0; font-family: Inter, Arial, sans-serif; }
+button { cursor: pointer; border: 0; }
+.app { min-height: 100vh; padding: 24px; transition: .2s; }
+.dark { background: #11131d; color: #f5f5fa; }
+.light { background: #f4f5fa; color: #202233; }
+header { max-width: 1050px; margin: auto; display: flex; align-items: center; justify-content: space-between; }
+.brand { display: flex; align-items: center; gap: 12px; }
+.logo { background: #8b6cf6; color: white; width: 45px; height: 45px; border-radius: 14px; display: grid; place-items: center; font-size: 24px; font-weight: bold; }
+h2, h1, h3, p { margin-top: 0; }
+.brand h2 { margin-bottom: 3px; font-size: 19px; }
+small { opacity: .6; }
+header button { padding: 12px; border-radius: 12px; font-size: 19px; }
+.welcome { max-width: 1050px; margin: 55px auto 30px; text-align: center; padding: 35px 15px; }
+.avatar { font-size: 48px; margin-bottom: 15px; }
+.welcome h1 { font-size: clamp(25px, 5vw, 38px); margin-bottom: 12px; }
+.welcome p { opacity: .65; }
+.primary { background: #8064ed; color: white; padding: 14px 24px; border-radius: 12px; font-weight: 600; margin-top: 10px; }
+.chat { max-width: 850px; margin: auto; border-radius: 18px; overflow: hidden; border: 1px solid #8883; }
+.chat-title { padding: 18px; display: flex; justify-content: space-between; font-weight: 600; border-bottom: 1px solid #8883; }
+.online { color: #28c982; font-size: 12px; }
+.empty { text-align: center; padding: 65px 15px; opacity: .65; }
+.empty div { font-size: 38px; margin-bottom: 15px; }
+.empty h3 { margin-bottom: 8px; }
+.message-input { display: flex; padding: 14px; gap: 10px; border-top: 1px solid #8883; }
+.message-input input { flex: 1; min-width: 0; padding: 14px; border: 0; border-radius: 10px; background: #8882; color: inherit; }
+.message-input button { padding: 0 20px; border-radius: 10px; background: #8064ed; color: white; }
+.message-input button:disabled { opacity: .5; }
+footer { text-align: center; opacity: .5; font-size: 12px; padding: 35px 0 10px; }
